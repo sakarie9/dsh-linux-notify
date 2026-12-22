@@ -1,0 +1,20 @@
+{
+  "name": "@local/dsh-linux-notify",
+  "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "Configurable Linux desktop notifications for DeepSeek Harness via notify-send.",
+  "scripts": {"test": "node --test"},
+  "private": true,
+  "type": "module",
+  "dependencies": {"@deepseek-ai/schemastery": "~3.20.1"},
+  "exports": {".": "./index.js", "./client": "./client.js", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg"},
+  "files": ["index.js", "client.js", "locale/*.json", "icon.svg", "cordis.patch.yml"],
+  "dsh": {
+    "bundle": {"patch": "./cordis.patch.yml"},
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-plugin-manager", "@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}

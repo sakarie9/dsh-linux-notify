@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-linux-notify
+      name: '@local/dsh-linux-notify'
+      config: {}

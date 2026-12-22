@@ -1,0 +1,12 @@
+node_modules/
+.npm-cache/
+coverage/
+*.log
+*.tgz
+.env
+.env.*
+!.env.example
+.npmrc
+.idea/
+.vscode/
+.DS_Store
